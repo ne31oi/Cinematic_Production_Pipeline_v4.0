@@ -1,0 +1,250 @@
+{
+  "version": "4.0",
+  "active_skills": [
+    "skills/00-pipeline-orchestrator/SKILL.md",
+    "skills/01-session-canon/SKILL.md",
+    "skills/02-story-adaptation/SKILL.md",
+    "skills/03-asset-bibles/SKILL.md",
+    "skills/04-cinematic-performance-continuity/SKILL.md",
+    "skills/05-magic-canon-cinematic/SKILL.md",
+    "skills/06-screenplay/SKILL.md",
+    "skills/07-cinematic-r2v-living-world/SKILL.md",
+    "skills/08-vfx-production/SKILL.md",
+    "skills/09-audio-edit/SKILL.md",
+    "skills/10-qc-repair/SKILL.md",
+    "skills/11-universal-directing-language/SKILL.md",
+    "skills/12-universal-cinematography/SKILL.md",
+    "skills/13-universal-editing-rhythm/SKILL.md",
+    "skills/14-universal-performance-ensemble/SKILL.md",
+    "skills/15-universal-sound-audiovisual-pov/SKILL.md",
+    "skills/16-cinematic-craft-adapter/SKILL.md",
+    "skills/17-production-continuity-repair/SKILL.md",
+    "skills/18-production-release/SKILL.md"
+  ],
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "2e56f8c6acabaf04fba8d2af4295a958cd7db6a121117b1b04af16c6b2792a34"
+    },
+    {
+      "path": "README.md",
+      "sha256": "521a881c5b6ee6ca83bbe3f6cdc54c2b82c2408b5e97ffe2b28889f777788394"
+    },
+    {
+      "path": "examples/DIRECTING_CASES.md",
+      "sha256": "93a035b8ff31821cdb2fb4f726d8c899f9c8c83537f16850a52658940873442d"
+    },
+    {
+      "path": "examples/EP01_VOICE_AND_SCALE_BIBLE_v3.3.md",
+      "sha256": "4535168ed4e897090279137a1979f8097939346c03fe4bbf69b98cd63b8be1b1"
+    },
+    {
+      "path": "examples/H3_VERTICAL_WATER_TEST.md",
+      "sha256": "670a1f7f69ac12a547746e05237fb63893a6e38e3b33401d25cfd5dd6ea0e6ae"
+    },
+    {
+      "path": "examples/MAGIC_CASES.md",
+      "sha256": "431a6b65a343b478c52f9f65b799f05c7958b737a5176a722fbec812b1202026"
+    },
+    {
+      "path": "originals/Cinematic_R2V_v2_Living_World.md",
+      "sha256": "153f106838e723e8b6115f9fcadd8fb10119d5ffb8ac1e886d153d6c777086fc"
+    },
+    {
+      "path": "originals/Cinematic_R2V_v2_skill.zip",
+      "sha256": "9e7edd2afb44cd673506f21b4059eefe9a7c22b1d7eb633c72b9b61fa07c8e27"
+    },
+    {
+      "path": "originals/README_v3.3.md",
+      "sha256": "95a0ec478ccaef7d04c408737eaf68872ae145a32a7b135c0cb3f205ceb18465"
+    },
+    {
+      "path": "originals/cinematic-r2v-v2/SKILL.md",
+      "sha256": "4b52f436cd305dd0a6a5ad6687cc91c70c67d49b8036aa25016017e2565db3b9"
+    },
+    {
+      "path": "originals/cinematic-r2v-v2/references/living-world-examples.md",
+      "sha256": "6df1194df308ed703107e30a77c00cdcaf1f7f7ffe96f2fd15e8be2afdfefd86"
+    },
+    {
+      "path": "originals/cinematic-r2v-v2/references/magicut-v1-original.md",
+      "sha256": "b2ebe3a2b02978390c45d23500cee02d888de4d29992bf357349aeb50adb3bb5"
+    },
+    {
+      "path": "originals/magicut-v1.zip",
+      "sha256": "d1d3e0370fb9d5a7114d557a8db06c3024b1dfc5cf666127cfc43ee9ab34a53a"
+    },
+    {
+      "path": "originals/orchestrator_v3.3.md",
+      "sha256": "b685efd47fa68e34fca720d10e1fdfe1ba03c3350d19eb0cd18c50c7d23242fe"
+    },
+    {
+      "path": "profiles/DND_SERIES_H3.md",
+      "sha256": "886dcd122994a9da41fc370f9c6b68a0c8da10e8bbbd74fb42758046218097dd"
+    },
+    {
+      "path": "profiles/GENERAL.md",
+      "sha256": "fce041ea1f2c5164a1cfd6c238587ae9cc10f9eb3ba1fe0b8655c8d5bd5d3225"
+    },
+    {
+      "path": "profiles/MUSIC_VIDEO.md",
+      "sha256": "22e71f7a4b04b52b1637a25415d2787e496b09a492e516262d9394713d0dd1cc"
+    },
+    {
+      "path": "profiles/SHORT_FORM.md",
+      "sha256": "b185eb590adbbfa101814b1b97471e1ab6067c5ea91159452b1c0265c7f31729"
+    },
+    {
+      "path": "references/CRAFT_READING_MAP.md",
+      "sha256": "1f493f392929315fe47dc9a2fdbb8403798559fa201b2f2285c2e1a3d8232ad1"
+    },
+    {
+      "path": "skills/00-pipeline-orchestrator/SKILL.md",
+      "sha256": "35b76b15351717673a71330ad1a2d9bad874973587ee07d73c890ef813e816b4"
+    },
+    {
+      "path": "skills/01-session-canon/SKILL.md",
+      "sha256": "8669cdcd74d5fe4ed719b5395113e8ecfbbb7c41c2b8f52e0153be1b09f39bf1"
+    },
+    {
+      "path": "skills/02-story-adaptation/SKILL.md",
+      "sha256": "03b26de6edbd52ec581afe398a0801f533d21c379eb953ae72597172e0736fc7"
+    },
+    {
+      "path": "skills/03-asset-bibles/SKILL.md",
+      "sha256": "f38d157a0284dd4c4da7115a2b50ceb3dd230e94a9b61357f01a58fe2ee6fdc9"
+    },
+    {
+      "path": "skills/04-cinematic-performance-continuity/SKILL.md",
+      "sha256": "1fce5bb90cbf936a849b6a788a4ab505b89622e67a04f914b12e5f5fcc8e7bd9"
+    },
+    {
+      "path": "skills/05-magic-canon-cinematic/SKILL.md",
+      "sha256": "c084648e0e4347e989565795697fc1c03ceb4489f748ba2f576ab7abb54989d2"
+    },
+    {
+      "path": "skills/06-screenplay/SKILL.md",
+      "sha256": "e3aafacdd852b2b5416995ed90f8c13b6dd838d4a29c90bd91c9cd50e03a8e17"
+    },
+    {
+      "path": "skills/07-cinematic-r2v-living-world/SKILL.md",
+      "sha256": "03d515a99100fb0c9da9f6dd3db33b3192b02aab2af7f70e378f73724610f3f8"
+    },
+    {
+      "path": "skills/07-cinematic-r2v-living-world/references/living-world-examples.md",
+      "sha256": "cfe8cd19debc6f831954e8fad91d2acb7ade1e5ca103964976fa3b8d91692fa3"
+    },
+    {
+      "path": "skills/07-cinematic-r2v-living-world/references/magicut-v1-original.md",
+      "sha256": "b2ebe3a2b02978390c45d23500cee02d888de4d29992bf357349aeb50adb3bb5"
+    },
+    {
+      "path": "skills/08-vfx-production/SKILL.md",
+      "sha256": "b5448f5c38b049d0c77c0cb79c0111641e32a5a5b891e375bbd6e5cda8468d43"
+    },
+    {
+      "path": "skills/09-audio-edit/SKILL.md",
+      "sha256": "501f55b9f7cd1ed4a6473fc89ace4cf78eb181930fdb535833957f80fdf4ee91"
+    },
+    {
+      "path": "skills/10-qc-repair/SKILL.md",
+      "sha256": "0e35008fcf4e095b14a36f731a795fea3684815352d00f2c5e9e581d681a75f5"
+    },
+    {
+      "path": "skills/11-universal-directing-language/SKILL.md",
+      "sha256": "337f1f6ad01957f0b88dcaa1c676b504869f2234057c6c49d1cc49f748d2a4b8"
+    },
+    {
+      "path": "skills/12-universal-cinematography/SKILL.md",
+      "sha256": "2d83970cbb8daf541b7ebce29a8a500d5525a6a537f6a8e267d212e324dbf5df"
+    },
+    {
+      "path": "skills/13-universal-editing-rhythm/SKILL.md",
+      "sha256": "3d06d30b042e2e5f7ea0fa1c1a9a56f369bf879602d3287316f21ae1cbadd520"
+    },
+    {
+      "path": "skills/14-universal-performance-ensemble/SKILL.md",
+      "sha256": "f28fdab4f0bfb970271fb2adc1ec7581ac65c522530a27b08714dd24a1bc210c"
+    },
+    {
+      "path": "skills/15-universal-sound-audiovisual-pov/SKILL.md",
+      "sha256": "a1cd27862fb842d67260c88920159aa963078e5f6956039ee68240cd2013c71c"
+    },
+    {
+      "path": "skills/16-cinematic-craft-adapter/SKILL.md",
+      "sha256": "59130c86e26779e1b1001d06cf4e1f19c1a0c98444be98f8338f6c2f29ea0fee"
+    },
+    {
+      "path": "skills/17-production-continuity-repair/SKILL.md",
+      "sha256": "e0ba6b43607cb6cd8bc7bbc0acac6c6d30779e329731dbcb9ea824534fef7558"
+    },
+    {
+      "path": "skills/18-production-release/SKILL.md",
+      "sha256": "d05a79e8cb20bdd750a541f6b6c78db120f655d89897ab506a1a54982bf1f29a"
+    },
+    {
+      "path": "sources/SOURCE_REGISTRY.md",
+      "sha256": "a6124c8ce95d28c133b5dd6dad2448dbe7ceca190b127ea4a0e1da32fbdadd47"
+    },
+    {
+      "path": "templates/CONTINUITY_HANDOFF.md",
+      "sha256": "e3f65640d610979d2dd34a19e33e77c2163ca5b36f323a893532a53452cba43e"
+    },
+    {
+      "path": "templates/DELIVERY_MANIFEST.md",
+      "sha256": "f8655d4c88c215afd004b765e846888026721800af21bf5cf2660a4fc9bbfafc"
+    },
+    {
+      "path": "templates/EDIT_SOUND_MAP.md",
+      "sha256": "4fbe57f39d52914c1f7bf8dd7795d8018e643e524eaf807f82b2222be745ad69"
+    },
+    {
+      "path": "templates/GENERATION_PREFLIGHT.md",
+      "sha256": "99e4ee54e0b978ab8066a5bc309ea2d60401c5b6da2eedaa2e2c9c133f8bac73"
+    },
+    {
+      "path": "templates/MAGIC_CONTINUITY_LEDGER.md",
+      "sha256": "19af999ff70adaaa20f6887767dfc9f7c0a7660fe6c6d90995a668127dd622cc"
+    },
+    {
+      "path": "templates/PROJECT_WORKSPACE.md",
+      "sha256": "35faf435df11adfa8cb2b8980509f6d83c400d4f354dc8961548d34e5c86b2a9"
+    },
+    {
+      "path": "templates/QC_GATE_REPORT.md",
+      "sha256": "d5a089f9e2856b5ec9577f76309fcbe8da8862c0b65ab9de4bcfa6a77830775d"
+    },
+    {
+      "path": "templates/RENDER_REVIEW.md",
+      "sha256": "3d624a5596c74621f9a0d83c3d351f8b346d24ee06e1b61ca3889eeae68e48ab"
+    },
+    {
+      "path": "templates/SCENE_TREATMENT.md",
+      "sha256": "6b048c1fd4c52b585ef3e107c5dc59df631e30a446e0c1d3f494da277427db5f"
+    },
+    {
+      "path": "templates/SESSION_CANON_LEDGER.md",
+      "sha256": "613c3722147df6021fb9bd95042b7da7e4e42c0d619e98bfc3a4b8bbc7044058"
+    },
+    {
+      "path": "templates/SHOT_AND_ASSET_STATE.md",
+      "sha256": "8163460f942d47d20f12c8013c7c7dcf23ae635625fa389d4978c2f9bb656261"
+    },
+    {
+      "path": "templates/SHOT_DESIGN.md",
+      "sha256": "7b1d8233ab5f1f45ad168f476c0bf6147a7e4e513d617c34814680d99013d0c9"
+    },
+    {
+      "path": "templates/SPELL_RESEARCH_CARD.md",
+      "sha256": "a8b8d474d16e4f40a839c5c52ad29905c120485549e2aa6b19fae8971e905dc7"
+    },
+    {
+      "path": "templates/VFX_SPELL_CHOREOGRAPHY_SHEET.md",
+      "sha256": "482b136d3f06f18fb6ba9fbafac21db810dd7010e3b7fb3f766e0b6f1343c92c"
+    },
+    {
+      "path": "templates/VOICE_SCALE_AND_SCENE_GATE.md",
+      "sha256": "4535168ed4e897090279137a1979f8097939346c03fe4bbf69b98cd63b8be1b1"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+# Scene treatment — [SC-ID]
+- Source/canon IDs, facts vs artistic choices, unknowns:
+- Place/time, prior and next scene:
+- Dramatic function, audience POV, knowledge/emotion IN→OUT:
+- Character objectives, tactics, stakes, relationship changes:
+- Beat sequence: visible action / subtext / reaction / consequence:
+- Blocking and geography: world anchors, axis, entrances, routes, eyelines:
+- Visual concept: distance, light, palette, composition, space, motifs:
+- Attention hierarchy: primary / secondary / hidden / off-screen:
+- Rhythm: hold/reveal/pause, desired duration, what not to show yet:
+- Sound POV and important cues:
+- Alternative staging and reason selected:
+- AI constraints, fallback, canon/voice/scale/audio gates:
+- Approval / open questions:

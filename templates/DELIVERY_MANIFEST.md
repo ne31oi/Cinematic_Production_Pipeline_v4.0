@@ -1,0 +1,2 @@
+# Delivery manifest
+Project/version, approved master, actual duration, aspect, resolution, FPS, codec, color space, audio format and measured loudness if available. Platform spec/date/source; subtitles and safe zones; rights status; music/voice/asset permissions; AI disclosure when required. List masters/versions, thumbnails, stems, NLE project, archive hashes. QC full playback, audio, sync, title spelling, no artifacts; approval, publication status (not assumed). Open blockers and responsible next action.
